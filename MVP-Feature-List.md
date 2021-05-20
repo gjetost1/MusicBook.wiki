@@ -6,6 +6,7 @@ Features to implement:
 * Sign up redirects user to the sign up page.
 * Log in redirects user to their user page with authorized permissions.
   * Logged-in users can create venues, and confirm bookings with venues.
+  * A user can view all venue bookings on their user page.
 * Log out redirects user to home page.
 * All visitors can see venues.
 
@@ -17,10 +18,12 @@ Features to implement:
   * Create (register) venue.
   
 * Venue page allows users to see venue details:
-  * Users can see if a venue is booked.
+  * Users can see a venue calendar, to see if a venue is booked.
   * Logged in users can book a venue.
-
+  * Venue page owners can edit venue details.
+  * Venue owners can approve a booking.
 * Registered venues will have unique URL.
 
 ### 3. Book Venues
-* Users can book performances at venues.
+* From the venue page, users can request an available booking.
+* After being approved, booking a venue updates it's public calendar.
