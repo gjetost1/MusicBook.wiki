@@ -1,4 +1,4 @@
-Database Schema goes here.
+![MusicBook](https://user-images.githubusercontent.com/73906585/119051558-f27e8200-b988-11eb-9397-c19972022e62.png)
 
 
 ### SCHEMA
