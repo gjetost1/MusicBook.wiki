@@ -1,5 +1,5 @@
 ### MVP List
-MusicBook, an Airbnb clone, is a website for users to register venues, search venues, and book venues.
+MusicBook, an Airbnb clone, is a website for users (musicians or bookers) to register venues, search venues, and book venues.
 
 Features to implement:
 ### 1. New account creation, log in, and log out.
