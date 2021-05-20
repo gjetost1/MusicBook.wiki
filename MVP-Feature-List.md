@@ -1,0 +1,26 @@
+### MVP List
+MusicBook, an Airbnb clone, is a website for users to register venues, search venues, and book venues.
+
+Features to implement:
+### 1. New account creation, log in, and log out.
+* Sign up redirects user to the sign up page.
+* Log in redirects user to their user page with authorized permissions.
+  * Logged-in users can create venues, and confirm bookings with venues.
+* Log out redirects user to home page.
+* All visitors can see venues.
+
+### 2. Register venues
+* If logged in, clicking on a venue leads to venue page.
+* Create venue redirects to create venue page.
+
+* Create venue page allows user(owner) to:
+  * Create (register) venue.
+  
+* Venue page allows users to see venue details:
+  * Users can see if a venue is booked.
+  * Logged in users can book a venue.
+
+* Registered venues will have unique URL.
+
+### 3. Book Venues
+* Users can book performances at venues.
