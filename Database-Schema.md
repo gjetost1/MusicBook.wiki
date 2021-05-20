@@ -21,7 +21,6 @@ Database Schema goes here.
 |-------|-------|------|
 | id    | int | not null, primary key, auto increment|
 |name| varchar(30)| not null|
-|description| text| not null|
 |owner_id| int |not null, foreign key|
 |venueImg| varChar(999)||
 |capacity|int||
@@ -29,7 +28,7 @@ Database Schema goes here.
 | pay  | var(20)    |   not null |
 | city   | var(50)    |   not null |
 | state  | var(20)    |   not null |
-|author_id| int| not null|
+|description| text| not null|
 |createdAt| datetime| now(), not null|
 |updatedAt| datetime| now(), not null|
 
