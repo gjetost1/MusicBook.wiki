@@ -1,4 +1,4 @@
-![MusicBook](https://user-images.githubusercontent.com/73906585/119051558-f27e8200-b988-11eb-9397-c19972022e62.png)
+![MusicBookratingfix](https://user-images.githubusercontent.com/73906585/119052021-92d4a680-b989-11eb-92fe-e42b29e4f591.png)
 
 
 ### SCHEMA
@@ -29,10 +29,12 @@
 | city   | var(50)    |   not null |
 | state  | var(20)    |   not null |
 |description| text| not null|
+|rating| int | not null, foreign key|
 |createdAt| datetime| now(), not null|
 |updatedAt| datetime| now(), not null|
 
 * owner_id references `users.id`
+* rating references `ratings.id`
 
 ### bookings
 |column name| data type| constraints|
