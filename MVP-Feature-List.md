@@ -10,7 +10,12 @@ Features to implement:
 * Log out redirects user to home page.
 * All visitors can see venues.
 
-### 2. Register venues
+### 2. Home Map
+* Displays all venues on map for users.
+* If logged in, clicking on a venue leads to venue page.
+* Create venue redirects to create venue page.
+
+### 3. Create venues
 * If logged in, clicking on a venue leads to venue page.
 * Create venue redirects to create venue page.
 
@@ -24,6 +29,6 @@ Features to implement:
   * Venue owners can approve a booking.
 * Registered venues will have unique URL.
 
-### 3. Book Venues
+### 4. Book Venues
 * From the venue page, users can request an available booking.
 * After being approved, booking a venue updates it's public calendar.
