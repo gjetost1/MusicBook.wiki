@@ -54,6 +54,7 @@
 |user_id| int| not null, foreign key|
 |venue_id|int| not null, foreign key|
 |review| text||
+|rating| int||
 |createdAt| datetime| now(), not null|
 |updatedAt| datetime| now(), not null|
 
