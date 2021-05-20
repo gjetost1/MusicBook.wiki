@@ -41,7 +41,6 @@
 | owner_id| int| not null, foreign key|
 | venue_id| int| not null, foreign key|
 | confirmedDate | date | not null|
-
 |createdAt| datetime| now(), not null|
 |updatedAt| datetime| now(), not null|
 
