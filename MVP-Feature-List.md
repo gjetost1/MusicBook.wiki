@@ -32,3 +32,8 @@ Features to implement:
 ### 4. Book Venues
 * From the venue page, users can request an available booking.
 * After being approved, booking a venue updates it's public calendar.
+
+### BONUS
+* Bonus: Spots search (by location & availability) & Google Maps on search
+* Bonus: Messaging
+* Bonus: User/host profiles
