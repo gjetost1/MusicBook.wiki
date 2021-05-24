@@ -1,5 +1,5 @@
 ![MusicBookratingfix](https://user-images.githubusercontent.com/73906585/119052021-92d4a680-b989-11eb-92fe-e42b29e4f591.png)
-
+add street,lat,lng
 
 ### SCHEMA
 
